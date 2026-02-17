@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EL-BETHEL SCHOOL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>EL-BETHEL SCHOOL</h1>
+    <p>Nurturing Excellence from Creche to Kindergarten</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Admissions</a>
+    <a href="#">Programs</a>
+    <a href="#">Contact</a>
+    <a href="#">Gallery</a>
+  </nav>
+
+  <!-- Slideshow -->
+  <section class="slideshow-container">
+    <div class="slide fade">
+      <img src="images/admissions.jpg" alt="Admissions">
+      <div class="caption">
+        Admissions Open – Apply Today!
+        <button onclick="enrollNow()">Enroll Now</button>
+      </div>
+    </div>
+
+    <div class="slide fade">
+      <img src="images/classroom.jpg" alt="Classroom">
+      <div class="caption">
+        Interactive classrooms for young learners
+        <button onclick="bookVisit()">Book a Visit</button>
+      </div>
+    </div>
+
+    <div class="slide fade">
+      <img src="images/playground.jpg" alt="Playground">
+      <div class="caption">
+        Safe and fun playground
+        <button onclick="bookVisit()">Book a Visit</button>
+      </div>
+    </div>
+
+    <div class="slide fade">
+      <img src="images/kindergarten.jpg" alt="Kindergarten">
+      <div class="caption">
+        Preparing children for primary school success
+        <button onclick="enrollNow()">Enroll Now</button>
+      </div>
+    </div>
+
+    <!-- Navigation arrows -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+  </section>
+
+  <!-- Dots -->
+  <div style="text-align:center">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+  </div>
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/233246092423" class="whatsapp-float" target="_blank">
+  <img src="images/whatsapp.png" alt="WhatsApp Chat">
+</a>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/233246092423" class="whatsapp-float" target="_blank">
+  <img src="images/whatsapp.png" alt="WhatsApp Chat">
+</a>
+
+<!-- Phone Floating Button -->
+<a href="tel:+233246092423" class="phone-float">
+  <img src="images/phone.png" alt="Call Us">
+</a>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/233246092423" class="whatsapp-float" target="_blank">
+  <img src="images/whatsapp.png" alt="WhatsApp Chat">
+</a>
+
+<!-- Phone Floating Button -->
+<a href="tel:+233246092423" class="phone-float">
+  <img src="images/phone.png" alt="Call Us">
+</a>
+
+<!-- Email Floating Button -->
+<a href="mailto:elbethelschool@gmail.com" class="email-float">
+  <img src="images/email.png" alt="Email Us">
+</a>
+<!-- Quick Contact Floating Menu -->
+<div class="contact-menu">
+  <button class="contact-main" onclick="toggleMenu()">☰</button>
+  <div class="contact-options">
+    <a href="https://wa.me/233246092423" target="_blank" title="WhatsApp">
+      <img src="images/whatsapp.png" alt="WhatsApp">
+    </a>
+    <a href="tel:+233246092423" title="Call Us">
+      <img src="images/phone.png" alt="Phone">
+    </a>
+    <a href="mailto:elbethelschool@gmail.com" title="Email Us">
+      <img src="images/email.png" alt="Email">
+    </a>
+  </div>
+</div>
+<div class="contact-menu">
+  <button class="contact-main" onclick="toggleMenu()">☰</button>
+  <div class="contact-options">
+    <a href="https://wa.me/233246092423" target="_blank" title="WhatsApp">
+      <img src="images/whatsapp.png" alt="WhatsApp">
+    </a>
+    <a href="tel:+233246092423" title="Call Us">
+      <img src="images/phone.png" alt="Phone">
+    </a>
+    <a href="mailto:elbethelschool@gmail.com" title="Email Us">
+      <img src="images/email.png" alt="Email">
+    </a>
+  </div>
+</div>
+
+  <footer>
+    <p>📍 Adjiringanor, Accra | 📞 0246-092423 / 0248-082423</p>
+    <p>&copy; 2026 EL-BETHEL SCHOOL. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
